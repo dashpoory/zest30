@@ -1,0 +1,62 @@
+body{
+    background-image: url("images/baksale.jpg");
+    min-height: 100vt;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 15px;
+}
+h1{
+    font-size: 200%;
+    text-align: center;
+    text-shadow: 1px 1px 1px blue;
+    text-transform:uppercase;
+}
+.td1{
+
+    margin: auto;
+}
+.td2,h3,p{
+    margin: auto;
+    font-size: 80%;
+}
+.HEAD2{
+    font-size: 100%;
+    text-shadow: 1px 1px 1px blue;
+}
+.matnt{
+    margin: auto;
+    padding-left: 50px;
+    line-height: 20px;
+}
+img:hover{
+    border: 1px solid black;
+    text-shadow: 5px 5px black;
+
+}
+.mform{
+        font-weight: bold;
+        font-size:100%;
+
+}
+form{
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    background-color: rgb(99, 145, 231);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.end{
+    font-size: 200%;
+    text-align: center;
+    text-shadow: 3px 3px 3px rgb(3, 3, 7);
+    text-transform:uppercase;
+    color: aliceblue;
+}
+
+div, table{
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+}
